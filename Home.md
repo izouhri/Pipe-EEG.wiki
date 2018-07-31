@@ -7,4 +7,4 @@ Avant et après la résolution des casse-têtes, les sujets devront répondre à
 
 
 **Déroulement de l'expérience**
-![alt text](https:\izouhri\Pipe_EEG\Deroulement_diagram.png "Déroulement de l'expérience")
+![alt text](https:/izouhri/Pipe_EEG/Deroulement_diagram.png "Déroulement de l'expérience")
